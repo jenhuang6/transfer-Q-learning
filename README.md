@@ -16,12 +16,12 @@ In offline Q-learning, training uses a fixed set of recorded transitions. A deep
 
 The Bellman target combines the immediate reward with the estimated value of the next state. Both quantities can differ across environments, even for the same state and action. For a transition from source $k$, we use the corrected target
 
-$$
+```math
 \widetilde{Y}_k =
 \underbrace{R + \widehat{\delta}_{r,k}}_{\text{corrected reward}}
 + \gamma(1-D)
 \underbrace{\left[V(S') + \widehat{\delta}_{c,k}^{V}\right]}_{\text{corrected continuation}}.
-$$
+```
 
 The two corrections estimate target-minus-source differences in expected reward and continuation value, using the same frozen value function $V$ in both environments. Empirical Bayes shrinkage pulls uncertain estimates toward zero. At termination, $D=1$ and only the corrected reward remains.
 

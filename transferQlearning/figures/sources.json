@@ -1,0 +1,65 @@
+{
+  "report_sha256": "e0d6f2a8d7053f0c410b2a66ec37854f2d2f215a44688829e8d7eddd5e3e7074",
+  "figures": {
+    "figures/simulation/target_policy_return.pdf": {
+      "figure": 3,
+      "page": 12,
+      "box_top_origin": [
+        76,
+        63,
+        538,
+        396
+      ],
+      "sha256": "19e67a276ccacfdabfb4644c91a361885af517d1e02d1ec39e7374fd00c33d1b",
+      "original_content_stream_unchanged": true
+    },
+    "figures/simulation/correction_and_local_selection_benefits.pdf": {
+      "figure": 4,
+      "page": 13,
+      "box_top_origin": [
+        72,
+        63,
+        540,
+        288
+      ],
+      "sha256": "5738e0393bf51bf62a8eb3ec68e0cf46de7a31fde344d8ebeb3b834634b0770b",
+      "original_content_stream_unchanged": true
+    },
+    "figures/simulation/negative_transfer_risk.pdf": {
+      "figure": 5,
+      "page": 13,
+      "box_top_origin": [
+        125,
+        500,
+        487,
+        655
+      ],
+      "sha256": "62295f401f84fa068ca68d787b410da3e74b6b025045013ab312f011b694b8f3",
+      "original_content_stream_unchanged": true
+    },
+    "figures/simulation/compatible_source_replay_allocation.pdf": {
+      "figure": 6,
+      "page": 14,
+      "box_top_origin": [
+        78,
+        158,
+        534,
+        341
+      ],
+      "sha256": "6d674e8e39f8bca4e217038f4fa3472761a478e0453a9f9101132c89611e4a4e",
+      "original_content_stream_unchanged": true
+    },
+    "figures/real_data/m5_transfer_effects.pdf": {
+      "figure": 7,
+      "page": 16,
+      "box_top_origin": [
+        69,
+        117,
+        543,
+        305
+      ],
+      "sha256": "1dd9f90e893df8b5a570d9595db857228fc9d552f4a7eacdf9dbe1fadf8d7f5e",
+      "original_content_stream_unchanged": true
+    }
+  }
+}

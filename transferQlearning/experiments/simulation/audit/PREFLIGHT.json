@@ -1,0 +1,126 @@
+{
+  "passed": true,
+  "environment_checks": [
+    {
+      "rotation": 0,
+      "setting": "composition_0",
+      "compatible_count": 0,
+      "passed": true
+    },
+    {
+      "rotation": 0,
+      "setting": "composition_25",
+      "compatible_count": 1,
+      "passed": true
+    },
+    {
+      "rotation": 0,
+      "setting": "composition_50",
+      "compatible_count": 2,
+      "passed": true
+    },
+    {
+      "rotation": 0,
+      "setting": "composition_100",
+      "compatible_count": 4,
+      "passed": true
+    },
+    {
+      "rotation": 1,
+      "setting": "composition_0",
+      "compatible_count": 0,
+      "passed": true
+    },
+    {
+      "rotation": 1,
+      "setting": "composition_25",
+      "compatible_count": 1,
+      "passed": true
+    },
+    {
+      "rotation": 1,
+      "setting": "composition_50",
+      "compatible_count": 2,
+      "passed": true
+    },
+    {
+      "rotation": 1,
+      "setting": "composition_100",
+      "compatible_count": 4,
+      "passed": true
+    },
+    {
+      "rotation": 2,
+      "setting": "composition_0",
+      "compatible_count": 0,
+      "passed": true
+    },
+    {
+      "rotation": 2,
+      "setting": "composition_25",
+      "compatible_count": 1,
+      "passed": true
+    },
+    {
+      "rotation": 2,
+      "setting": "composition_50",
+      "compatible_count": 2,
+      "passed": true
+    },
+    {
+      "rotation": 2,
+      "setting": "composition_100",
+      "compatible_count": 4,
+      "passed": true
+    },
+    {
+      "rotation": 3,
+      "setting": "composition_0",
+      "compatible_count": 0,
+      "passed": true
+    },
+    {
+      "rotation": 3,
+      "setting": "composition_25",
+      "compatible_count": 1,
+      "passed": true
+    },
+    {
+      "rotation": 3,
+      "setting": "composition_50",
+      "compatible_count": 2,
+      "passed": true
+    },
+    {
+      "rotation": 3,
+      "setting": "composition_100",
+      "compatible_count": 4,
+      "passed": true
+    }
+  ],
+  "new_seeds": [
+    38000,
+    38001,
+    38002,
+    38003,
+    38004,
+    38005,
+    38006,
+    38007,
+    38008,
+    38009,
+    38010,
+    38011,
+    38012,
+    38013,
+    38014
+  ],
+  "cells": 240,
+  "datasets": 300,
+  "streams": 2820,
+  "all_full_target_budget": true,
+  "local_only": true,
+  "source_labels_not_training_inputs": true,
+  "composition_25_correct": true,
+  "no_historical_model_reuse": true
+}

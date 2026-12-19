@@ -1,0 +1,18 @@
+# Local Python environment
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.ipynb_checkpoints/
+.env
+.env.*
+# Inputs and regenerated fits stay local
+/data/raw/
+/runs/
+*.npz
+*.npy
+*.pt
+*.pth
+*.log
+*.tmp

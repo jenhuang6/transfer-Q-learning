@@ -1,0 +1,31 @@
+benchmark,target,method,reference,equal_cell_mean
+m5,CA_4,Original Local Selection,All-Source Correction,-0.21874539402113932
+m5,CA_4,Original Local Selection,Target-only DQN,0.19862099881949252
+m5,CA_4,Original Local Selection,Direct Pooling,-0.19715322219860215
+m5,CA_4,All-Source Correction,Direct Pooling,0.021592171822537174
+m5,CA_4,Direct Pooling,Target-only DQN,0.39577422101809456
+m5,TX_1,Original Local Selection,All-Source Correction,0.283548691809136
+m5,TX_1,Original Local Selection,Target-only DQN,0.20682054596808877
+m5,TX_1,Original Local Selection,Direct Pooling,0.36025776856355496
+m5,TX_1,All-Source Correction,Direct Pooling,0.07670907675441893
+m5,TX_1,Direct Pooling,Target-only DQN,-0.15343722259546624
+m5,WI_1,Original Local Selection,All-Source Correction,-0.07799924306025385
+m5,WI_1,Original Local Selection,Target-only DQN,0.4756993040825447
+m5,WI_1,Original Local Selection,Direct Pooling,-0.17509793678299046
+m5,WI_1,All-Source Correction,Direct Pooling,-0.09709869372273651
+m5,WI_1,Direct Pooling,Target-only DQN,0.6507972408655353
+city,12,Original Local Selection,All-Source Correction,0.0
+city,12,Original Local Selection,Target-only DQN,0.0
+city,12,Original Local Selection,Direct Pooling,0.0
+city,12,All-Source Correction,Direct Pooling,0.0
+city,12,Direct Pooling,Target-only DQN,0.0
+city,2,Original Local Selection,All-Source Correction,-0.0006431511712791
+city,2,Original Local Selection,Target-only DQN,0.0
+city,2,Original Local Selection,Direct Pooling,0.000230176438527725
+city,2,All-Source Correction,Direct Pooling,0.000873327609806825
+city,2,Direct Pooling,Target-only DQN,-0.000230176438527725
+city,6,Original Local Selection,All-Source Correction,-0.000156746013972375
+city,6,Original Local Selection,Target-only DQN,0.000531085589491425
+city,6,Original Local Selection,Direct Pooling,-0.000156746013972375
+city,6,All-Source Correction,Direct Pooling,0.0
+city,6,Direct Pooling,Target-only DQN,0.0006878316034638

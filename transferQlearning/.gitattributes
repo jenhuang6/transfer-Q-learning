@@ -1,0 +1,8 @@
+# Archived CSVs mix LF and CRLF. Preserve exact bytes for checksum verification.
+*.csv -text
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.pdf binary
+*.png binary
+*.gz binary

@@ -1,0 +1,27 @@
+{
+  "training_code": {
+    "_network.py": "26ec8e510fb0a91623ddcc59086fc5f93d634be40b789b5e2c833495a23b17c6",
+    "_correction_v3.py": "56f914df8df239f584ff5b4926c1c146e9ae78651fc71f88290c63d401210a33",
+    "correction.py": "210cba67880ad72155cad9349fb22a49ad2543bf7adc41704522cf9987544762",
+    "learner.py": "20510890c415c8debd29151fdaa4d0d67db6050a6db8efd6689e5f37636b0b8b",
+    "environment.py": "91a239b74b48b36d89fb862904aaecd7bd41ea55a896d4f8100838b88c0643db",
+    "mdp_utils.py": "d399458fb565c21d32d88e170c7545ffc81f38fcb64b565e84509dc4328be82b",
+    "randomization.py": "39fbeb79dc0be7c2bd4a26d16b533cda3992fb7dced0c6c51484c3c34fb7f62c",
+    "weights.py": "616e5963cf677c09aac49a485184390240141efa77cd328e3590d2d8798f24a9",
+    "weights_v6_reference.py": "6d907d72963ba312b423e5c828d79163fbd3140565f86ca378d54781940e4006",
+    "common.py": "73b58c4b4dc59cd9eb8b5a24761e3fc3ce13e4a6cf5fdbcc6cc064ddb743a87a",
+    "data.py": "1cfa8639491aa5c1114ee044de944d9ae2545289d5c1cf6dfcce46d1b41d6d5b",
+    "run.py": "ec8cafe48219b47e5c89e7d3335d6e68cff0350606491753e92dba308a54a262"
+  },
+  "config_hashes": {
+    "configs/formal.json": "dc2396b3a250f36f4062b5b86d0e1ab1f3315bfc781edf438ecee4940cdb8ccb",
+    "configs/methods.json": "5ebea14eb11b8e526462e891b360d7a2bcc591a77e7b89f1cb86ec5e018020c8",
+    "configs/environment.json": "a3494d3fa4f0e808dc5c52185a97c8e5c67a588b46eb3110bf7246d40d8f6d2f",
+    "configs/SEEDS.json": "1f0a6d95d27ed97fbf5e5f9cf27adc98461645029ac0c270899ccb26d6a2b330",
+    "configs/ENVIRONMENTS.json": "1f22916df9aca02e5cc9db442f7e236a9650a83c2e3c31487ec0e0ea6e459940",
+    "PROTOCOL.md": "07f72afeb2095c46fa9c8f61b0a2e97977a5dc8034d3b1e625badda440644148"
+  },
+  "frozen_utc": "2026-12-08T12:16:27Z",
+  "before_any_v8_fit": true,
+  "oracle_outcome_tuning": false
+}

@@ -1,0 +1,30 @@
+{
+  "methods": [
+    "target",
+    "raw",
+    "corrected",
+    "local"
+  ],
+  "options": {
+    "width": 32,
+    "lr": 0.001,
+    "blocks": 20,
+    "steps": 200,
+    "batch": 64,
+    "cap": 0.5,
+    "boot": 64,
+    "correction_mode": "shrunk_stage",
+    "refresh_blocks": 2,
+    "kd_beta": 0.0,
+    "min_local_trajectories": 30,
+    "lambda_alpha": 0.0,
+    "lambda_D": 0.0
+  },
+  "cap": 0.5,
+  "local_objective": "unchanged cross-fitted MSE, no extra penalties",
+  "reference_notation": "(-i)",
+  "target_training": "full nT trajectories for every final student",
+  "raw_source_share": 0.5,
+  "corrected_source_share": 0.5,
+  "weights_execution_change": "one-line filter retaining only v6 Original Local; no estimator modification"
+}

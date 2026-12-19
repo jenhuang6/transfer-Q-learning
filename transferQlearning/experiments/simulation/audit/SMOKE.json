@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "id": "composition_25_n50_seed38000",
+  "models": 4,
+  "updates_each": 4000,
+  "included_in_formal_grid": true,
+  "finite_saved_models": true,
+  "terminal_labels_correct": true,
+  "raw_uncorrected": true,
+  "raw_corrected_same_replay": true,
+  "original_local_only": true,
+  "no_source_target_baseline": true,
+  "trajectory_fold_exclusion": true
+}

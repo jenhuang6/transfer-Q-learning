@@ -1,0 +1,13 @@
+benchmark,target,pool,budget,feasibility,execution,complete_seeds,detail
+city,2,similar,84,Conditional Pilot,complete,3,
+city,2,similar,168,Pass,complete,3,
+city,2,mixed,84,Conditional Pilot,complete,3,
+city,2,mixed,168,Conditional Pilot,complete,3,
+city,6,similar,84,Conditional Pilot,complete,3,
+city,6,similar,168,Conditional Pilot,complete,3,
+city,6,mixed,84,Conditional Pilot,complete,3,
+city,6,mixed,168,Conditional Pilot,complete,3,
+city,12,similar,84,Conditional Pilot,complete,3,
+city,12,similar,168,Conditional Pilot,complete,3,
+city,12,mixed,84,Conditional Pilot,complete,3,
+city,12,mixed,168,Conditional Pilot,complete,3,

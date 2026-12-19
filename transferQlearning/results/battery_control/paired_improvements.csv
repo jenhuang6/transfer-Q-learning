@@ -1,0 +1,73 @@
+benchmark,target,pool,budget,method,reference,mean,seed_mcse,scenario_lo95,scenario_hi95,seed_71101,seed_71102,seed_71103,dimensionless_mean,identical_scenario_return_fraction,identical_panel_seeds
+city,12,mixed,84,Original Local Selection,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,mixed,84,Original Local Selection,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,mixed,84,Original Local Selection,All-Source Correction,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,mixed,84,All-Source Correction,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,mixed,84,Direct Pooling,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,mixed,84,All-Source Correction,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,mixed,168,Original Local Selection,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,mixed,168,Original Local Selection,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,mixed,168,Original Local Selection,All-Source Correction,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,mixed,168,All-Source Correction,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,mixed,168,Direct Pooling,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,mixed,168,All-Source Correction,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,similar,84,Original Local Selection,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,similar,84,Original Local Selection,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,similar,84,Original Local Selection,All-Source Correction,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,similar,84,All-Source Correction,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,similar,84,Direct Pooling,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,similar,84,All-Source Correction,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,similar,168,Original Local Selection,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,similar,168,Original Local Selection,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,similar,168,Original Local Selection,All-Source Correction,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,similar,168,All-Source Correction,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,similar,168,Direct Pooling,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,12,similar,168,All-Source Correction,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,mixed,84,Original Local Selection,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,mixed,84,Original Local Selection,Direct Pooling,0.0009207057541109776,0.003958754268678988,-0.005378838247310716,0.0070859011017029155,-0.005429185987429294,0.008191303249762227,0.0,0.00032075346468562864,0.961038961038961,1
+city,2,mixed,84,Original Local Selection,All-Source Correction,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,mixed,84,All-Source Correction,Direct Pooling,0.0009207057541109764,0.003958754268678986,-0.005378838247310716,0.0070859011017029155,-0.005429185987429294,0.008191303249762224,0.0,0.0003207534646856282,0.961038961038961,1
+city,2,mixed,84,Direct Pooling,Target-only DQN,-0.000920705754110975,0.003958754268678989,-0.007085901101702916,0.005378838247310719,0.0054291859874293,-0.008191303249762225,0.0,-0.0003207534646856277,0.961038961038961,1
+city,2,mixed,84,All-Source Correction,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,mixed,168,Original Local Selection,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,mixed,168,Original Local Selection,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,mixed,168,Original Local Selection,All-Source Correction,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,mixed,168,All-Source Correction,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,mixed,168,Direct Pooling,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,mixed,168,All-Source Correction,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,similar,84,Original Local Selection,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,similar,84,Original Local Selection,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,similar,84,Original Local Selection,All-Source Correction,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,similar,84,All-Source Correction,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,similar,84,Direct Pooling,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,similar,84,All-Source Correction,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,similar,168,Original Local Selection,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,similar,168,Original Local Selection,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,similar,168,Original Local Selection,All-Source Correction,-0.0025726046851164484,0.002572604685116449,-0.007081078407163778,0.0,0.0,-0.007717814055349346,0.0,-0.0008962384152951858,0.987012987012987,2
+city,2,similar,168,All-Source Correction,Direct Pooling,0.0025726046851164484,0.002572604685116449,0.0,0.007081078407163778,0.0,0.007717814055349346,0.0,0.0008962384152951858,0.987012987012987,2
+city,2,similar,168,Direct Pooling,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,2,similar,168,All-Source Correction,Target-only DQN,0.0025726046851164484,0.002572604685116449,0.0,0.007081078407163778,0.0,0.007717814055349346,0.0,0.0008962384152951858,0.987012987012987,2
+city,6,mixed,84,Original Local Selection,Target-only DQN,0.0013756632069276923,0.001138590815882406,0.0,0.003813501180373709,0.0,0.003635064151484814,0.0004919254692982632,0.0005621113915163151,0.987012987012987,1
+city,6,mixed,84,Original Local Selection,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,mixed,84,Original Local Selection,All-Source Correction,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,mixed,84,All-Source Correction,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,mixed,84,Direct Pooling,Target-only DQN,0.0013756632069276923,0.001138590815882406,0.0,0.003813501180373709,0.0,0.003635064151484814,0.0004919254692982632,0.0005621113915163151,0.987012987012987,1
+city,6,mixed,84,All-Source Correction,Target-only DQN,0.0013756632069276923,0.001138590815882406,0.0,0.003813501180373709,0.0,0.003635064151484814,0.0004919254692982632,0.0005621113915163151,0.987012987012987,1
+city,6,mixed,168,Original Local Selection,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,mixed,168,Original Local Selection,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,mixed,168,Original Local Selection,All-Source Correction,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,mixed,168,All-Source Correction,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,mixed,168,Direct Pooling,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,mixed,168,All-Source Correction,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,similar,84,Original Local Selection,Target-only DQN,0.0007486791510381809,0.0014978609826792827,-0.0017054631295187383,0.0037644976627664423,0.0,0.003635064151484814,-0.0013890266983702718,0.0003059186850895007,0.9826839826839827,1
+city,6,similar,84,Original Local Selection,Direct Pooling,-0.0006269840558895116,0.0006269840558895118,-0.0018809521676685348,0.0,0.0,0.0,-0.0018809521676685348,-0.00025619270642681454,0.9956709956709957,2
+city,6,similar,84,Original Local Selection,All-Source Correction,-0.0006269840558895116,0.0006269840558895118,-0.0018809521676685348,0.0,0.0,0.0,-0.0018809521676685348,-0.00025619270642681454,0.9956709956709957,2
+city,6,similar,84,All-Source Correction,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,similar,84,Direct Pooling,Target-only DQN,0.0013756632069276923,0.001138590815882406,0.0,0.003813501180373709,0.0,0.003635064151484814,0.0004919254692982632,0.0005621113915163151,0.987012987012987,1
+city,6,similar,84,All-Source Correction,Target-only DQN,0.0013756632069276923,0.001138590815882406,0.0,0.003813501180373709,0.0,0.003635064151484814,0.0004919254692982632,0.0005621113915163151,0.987012987012987,1
+city,6,similar,168,Original Local Selection,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,similar,168,Original Local Selection,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,similar,168,Original Local Selection,All-Source Correction,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,similar,168,All-Source Correction,Direct Pooling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,similar,168,Direct Pooling,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3
+city,6,similar,168,All-Source Correction,Target-only DQN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3

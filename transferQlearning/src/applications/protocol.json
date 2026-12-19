@@ -1,0 +1,80 @@
+{
+  "seeds": [
+    71101,
+    71102,
+    71103
+  ],
+  "learning_rate": 0.0003,
+  "updates": 30000,
+  "sync": 200,
+  "refresh": 400,
+  "batch": 64,
+  "width": 32,
+  "gamma": 0.95,
+  "cap": 0.5,
+  "bootstrap_draws": 64,
+  "split": "Within fixed development dates, two ordered calendar-block halves; hold out entire blocks jointly across domains. Reapply on each outer training half for Local nuisance fits. No test/validation date participates.",
+  "gates": {
+    "min_independent_fit_blocks": 4,
+    "min_supported_target_row_fraction": 0.9,
+    "cell_min_rows": 5,
+    "cell_min_external_blocks": 2,
+    "max_empty_boot_fraction": 0.1,
+    "adjustment": "If small budget fails support, use the midpoint in external dates between small and medium once; medium may use full available target training dates once."
+  },
+  "city": {
+    "days_train": [
+      0,
+      239
+    ],
+    "days_validation": [
+      240,
+      287
+    ],
+    "days_test": [
+      288,
+      364
+    ],
+    "target_dates": [
+      84,
+      168
+    ],
+    "source_dates": 240,
+    "trajectories_per_day": 4,
+    "H": 24,
+    "terminal": "Empty initial battery, no salvage, discard residual SOC at daily reset.",
+    "pool_rule": "Rank training-only standardized building profile, hourly load/PV and conditional immediate-reward and SOC-change moments given action and region. Four nearest vs two nearest and two farthest.",
+    "targets": [
+      "2",
+      "6",
+      "12"
+    ]
+  },
+  "m5": {
+    "department": "FOODS_3",
+    "H": 7,
+    "target_weeks": [
+      60,
+      120
+    ],
+    "source_weeks": 180,
+    "lead_time_days": 1,
+    "order_multipliers": [
+      0,
+      2,
+      5
+    ],
+    "margin_fraction": 0.25,
+    "fixed_order_cost": 0.25,
+    "holding_unit_fraction": 0.01,
+    "lost_sale_unit_fraction": 0.25,
+    "terminal": "No salvage; pay procurement on order; historical unit sales approximate demand.",
+    "targets": [
+      "CA_4",
+      "TX_1",
+      "WI_1"
+    ]
+  },
+  "adjustment": "No budget or pool revisions based on policy outcomes.",
+  "gate_revision": "90% is advisory only. Preserve nested folds and estimators."
+}

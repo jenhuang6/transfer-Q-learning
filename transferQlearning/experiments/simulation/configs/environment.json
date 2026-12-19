@@ -1,0 +1,68 @@
+{
+  "v6": {
+    "H": 10,
+    "states": "z=-1,+1; u=-2,-1,0,1,2",
+    "gamma": 0.95,
+    "reward": ".3*z-.5*(a-(1+.5*z+.25*u))**2-chi(z)*a**2+xi",
+    "z_transition": "sigmoid(.6*z+.2*u+beta(z)*(a-1))",
+    "u_transition": "normalized exp(-.5*(v-.6*u-.3*(a-1))**2)",
+    "target": {
+      "chi": 0,
+      "beta": 0.7,
+      "xi": 0
+    },
+    "exact": {
+      "chi": 0,
+      "beta": 0.7,
+      "xi": 0
+    },
+    "offset": {
+      "chi": 0,
+      "beta": 0.7,
+      "xi": 1
+    },
+    "incompatible": {
+      "chi": 0.4,
+      "beta": -0.3,
+      "xi": 0
+    },
+    "all_defined_pools": [
+      "composition_0",
+      "composition_25",
+      "composition_50",
+      "composition_75",
+      "composition_100",
+      "complementary"
+    ],
+    "primary_pools": [
+      "composition_0",
+      "composition_50",
+      "composition_100",
+      "complementary"
+    ],
+    "nesting": "canonical slots < compatible_count replaced sequentially; exact for even slot, offset for odd",
+    "rotation": "(physical slot - replicate index) modulo 4",
+    "reward_noise": "independent N(0,1)",
+    "behavior": "uniform actions",
+    "initial": "uniform states",
+    "terminal": "after stage 10; continuation=0",
+    "source_trajectories_each": 1000
+  },
+  "executed_pools": [
+    "composition_0",
+    "composition_25",
+    "composition_50",
+    "composition_100"
+  ],
+  "budgets": [
+    50,
+    200,
+    500,
+    1000
+  ],
+  "H": 10,
+  "gamma": 0.95,
+  "trajectories_per_source": 1000,
+  "rotation": "(physical_index - replicate_index % 4) % 4",
+  "composition_25": "canonical role 0 exact target; roles 1,2,3 incompatible"
+}

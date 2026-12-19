@@ -1,0 +1,42 @@
+{
+  "m5": {
+    "m5/calendar.csv": "568d0fe5f41790142379698732908e4e57432c1c6396f3f59fb880a9c2b54231",
+    "m5/sales_train_evaluation.csv": "c21a519596680feb86f27a9e62f6c8b583f8be60c2c195f080ae8ca2990af2b7",
+    "m5/sell_prices.csv": "5c7cf045b1abbdc8d5007809c40b3682c5216075937f93e2cef01caddc4a30d9"
+  },
+  "city": {
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/schema.json": "b1c3546de688298f428ca61d6300826dba0f73147534d3953b9378db789db6c3",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/pricing.csv": "bb94629d83146658c38015ebf8dade815c2557cd8a6c1abb7e1edc5012a483c6",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_1.csv": "7c80028c65f636dfdaea168447fddc1cd71da4cc16329e2e0fba1f723d2c916e",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_10.csv": "d8e4abd5d71ce889423e3239244940ed1c7f7efd0312b17c313ec138883739a4",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_11.csv": "c836eed05a64c8d1b1b1e01292f0dd1c4e41f884b5567020a8047af98fe506c9",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_12.csv": "699e9a57a866d6e657974df00439f904b3775cd5bed64768704dd0bf4a8fdc83",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_13.csv": "77a0bb52f706c32a67938e4db02796ac8ad16f97ab8665eb748a4d1824f0fbe2",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_14.csv": "07f855121c0084552925579e7e33cf128050745b97e989a227570ef4e1470a1b",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_15.csv": "67c4c0f78d4598394838b3ba3b853d84b3712de46022bd2aa56ab51b76873606",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_16.csv": "16da28c7e6ea9bd496945e3e2d402d10aac6a1f71840b0f691a7539165ca0486",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_17.csv": "cab102276853fce3455b2d21f3d8435e5381079de59a34390985d1f8bb9893c6",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_2.csv": "9742af5be4e83606b0f0c9a83ecc6312b860a049cbced7e6142a169769b57cf9",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_3.csv": "981b24cd13fdfc1ffc688fa7a96e83e138be073b5ec3e27cd4ce3e457bbe87f1",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_4.csv": "eff80b585e2e839b95f591914c83e6daefad01884ab8acdd381cc0ba5134a530",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_5.csv": "0579790ee34c11b8ba6b7430e1b85d0506353399da76621d018b552f8d5d62d9",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_6.csv": "ead9a4c2a6c5ca2526dbf747584a84c06d5990eb62c9482db607dc5719c02176",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_7.csv": "d140651d84c05dbd1f9a32a17fba5aaa21204685d37d508ebd17398783ccd1dc",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_8.csv": "a912f82d8e11aef7e40f6e1af087ac975c5d41dd570dbba50eb5ac0a5f715db5",
+    "citylearn/data/datasets/citylearn_challenge_2022_phase_all/Building_9.csv": "9be368c246f58050f56fc64d31df2966be2e74127aade0b330b2c40849ca08d6",
+    "citylearn/citylearn/__init__.py": "6730dec371de96f1157c23b6be2eb0bb9ea0ecf7bccd2f4d85b9aab13945ce7b",
+    "citylearn/citylearn/base.py": "281339ed3d150509946eef0d2df6cf8e2d060016415dd8cc52f99fa8f7eb92a7",
+    "citylearn/citylearn/energy_model.py": "e9069daa08639462a5683454c5ad5a6cb10643b89c6e1441fcc5174ae0b1f1d6",
+    "citylearn/citylearn/utilities.py": "788b6c00914f3c51365acd21fd431c18b818699f2c70d7f2bbced3c175a90d4c",
+    "citylearn/citylearn/data.py": "2e3ed110b6af67a41abe4d11b1079c6f156728105a8760db6494ea4dda5dbc74",
+    "citylearn/citylearn/random_streams.py": "f83f40587cfd4b1189c9b4f481594eed2f60d3b8315b7206da89dbcd91c06002",
+    "citylearn/citylearn/internal/__init__.py": "4be65562c88e4667911fcfc40383274148acecab47de959175df03238c0d7732",
+    "citylearn/citylearn/internal/deferrable_cycles.py": "3b12ec8709b83ee4c31656d2ab9c757fc3213634b09ab6316025bfcd25adcd09",
+    "citylearn/citylearn/internal/scalars.py": "6efed423b2c36ed655c8a0ec0b42dd68d02c085f170582cf4f41bf095b48ea75",
+    "citylearn/citylearn/internal/units.py": "70eb90b0013e7b0886a797fcfa4e21d5f9535334addba8b7659bf43dd958b876",
+    "citylearn/citylearn/internal/versions.py": "7f35bb4e951bfeff7451b2b738c989009bdafb24002728d1d5fe8cb8a0509846",
+    "citylearn/citylearn/utils/__init__.py": "a531dd1047d1a4b7e495e044cc039133077feb8bbf8f21c8c903dd8a72a115d2",
+    "citylearn/citylearn/utils/file_handler.py": "6615891c5968a5cf64e9d7541338f4f1f5153f91a2f671d16f208d70f4b3f486",
+    "citylearn/citylearn/utils/noise.py": "9f13293b7ac4c2bd6b242ffbe2b8d8da21bfa682ba4b3b607da4c4e2ad9baa64"
+  }
+}

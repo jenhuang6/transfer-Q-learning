@@ -1,0 +1,16 @@
+# Simulation reference environment: Python 3.9
+numpy==2.0.2 ; python_version < "3.11"
+scipy==1.13.1 ; python_version < "3.11"
+
+# Application reference environment: Python 3.12
+numpy==2.3.5 ; python_version >= "3.11"
+scipy==1.18.1 ; python_version >= "3.12"
+scipy==1.16.3 ; python_version == "3.11"
+pandas==2.2.3 ; python_version >= "3.11"
+# Imports used by the pinned CityLearn device modules
+requests ; python_version >= "3.11"
+simplejson ; python_version >= "3.11"
+filelock ; python_version >= "3.11"
+platformdirs ; python_version >= "3.11"
+PyYAML ; python_version >= "3.11"
+gymnasium ; python_version >= "3.11"

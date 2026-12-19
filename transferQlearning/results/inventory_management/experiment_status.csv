@@ -1,0 +1,13 @@
+benchmark,target,pool,budget,feasibility,execution,complete_seeds,detail
+m5,CA_4,similar,60,Pass,complete,3,
+m5,CA_4,similar,120,Pass,complete,3,
+m5,CA_4,mixed,60,Pass,complete,3,
+m5,CA_4,mixed,120,Pass,complete,3,
+m5,TX_1,similar,60,Pass,complete,3,
+m5,TX_1,similar,120,Pass,complete,3,
+m5,TX_1,mixed,60,Pass,complete,3,
+m5,TX_1,mixed,120,Pass,complete,3,
+m5,WI_1,similar,60,Pass,complete,3,
+m5,WI_1,similar,120,Pass,complete,3,
+m5,WI_1,mixed,60,Pass,complete,3,
+m5,WI_1,mixed,120,Pass,complete,3,

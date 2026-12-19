@@ -1,0 +1,8349 @@
+{
+  "target": {
+    "r": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+    "p": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f",
+    "initial": "aec75911cfd21467e2b1c9f8bb3fc0dc65c630ff5f47af89c9410c1e04ad6804"
+  },
+  "environments": [
+    {
+      "seed": 38000,
+      "setting": "composition_0",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38000,
+      "setting": "composition_25",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38000,
+      "setting": "composition_50",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38000,
+      "setting": "composition_100",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38001,
+      "setting": "composition_0",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38001,
+      "setting": "composition_25",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38001,
+      "setting": "composition_50",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38001,
+      "setting": "composition_100",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38002,
+      "setting": "composition_0",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38002,
+      "setting": "composition_25",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38002,
+      "setting": "composition_50",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38002,
+      "setting": "composition_100",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38003,
+      "setting": "composition_0",
+      "rotation": 3,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38003,
+      "setting": "composition_25",
+      "rotation": 3,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38003,
+      "setting": "composition_50",
+      "rotation": 3,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38003,
+      "setting": "composition_100",
+      "rotation": 3,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38004,
+      "setting": "composition_0",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38004,
+      "setting": "composition_25",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38004,
+      "setting": "composition_50",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38004,
+      "setting": "composition_100",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38005,
+      "setting": "composition_0",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38005,
+      "setting": "composition_25",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38005,
+      "setting": "composition_50",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38005,
+      "setting": "composition_100",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38006,
+      "setting": "composition_0",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38006,
+      "setting": "composition_25",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38006,
+      "setting": "composition_50",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38006,
+      "setting": "composition_100",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38007,
+      "setting": "composition_0",
+      "rotation": 3,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38007,
+      "setting": "composition_25",
+      "rotation": 3,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38007,
+      "setting": "composition_50",
+      "rotation": 3,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38007,
+      "setting": "composition_100",
+      "rotation": 3,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38008,
+      "setting": "composition_0",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38008,
+      "setting": "composition_25",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38008,
+      "setting": "composition_50",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38008,
+      "setting": "composition_100",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38009,
+      "setting": "composition_0",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38009,
+      "setting": "composition_25",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38009,
+      "setting": "composition_50",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38009,
+      "setting": "composition_100",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38010,
+      "setting": "composition_0",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38010,
+      "setting": "composition_25",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38010,
+      "setting": "composition_50",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38010,
+      "setting": "composition_100",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38011,
+      "setting": "composition_0",
+      "rotation": 3,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38011,
+      "setting": "composition_25",
+      "rotation": 3,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38011,
+      "setting": "composition_50",
+      "rotation": 3,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38011,
+      "setting": "composition_100",
+      "rotation": 3,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38012,
+      "setting": "composition_0",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38012,
+      "setting": "composition_25",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38012,
+      "setting": "composition_50",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38012,
+      "setting": "composition_100",
+      "rotation": 0,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38013,
+      "setting": "composition_0",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38013,
+      "setting": "composition_25",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38013,
+      "setting": "composition_50",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38013,
+      "setting": "composition_100",
+      "rotation": 1,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38014,
+      "setting": "composition_0",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38014,
+      "setting": "composition_25",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        }
+      ]
+    },
+    {
+      "seed": 38014,
+      "setting": "composition_50",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "incompatible",
+          "compatible": false,
+          "chi": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "beta": [
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3,
+            -0.3
+          ],
+          "xi": 0.0,
+          "reward_sha256": "50ddc8aa75471ab5e52b201b23ad2823a98ca022d17efea85ae2c19087790483",
+          "transition_sha256": "8a64d3b64c9a380ff9a336ee82fcd7c75833b4d7485581e30cdf92e3828cb283"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    },
+    {
+      "seed": 38014,
+      "setting": "composition_100",
+      "rotation": 2,
+      "sources": [
+        {
+          "source": "s1",
+          "role": 2,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s2",
+          "role": 3,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s3",
+          "role": 0,
+          "kind": "exact",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 0.0,
+          "reward_sha256": "14d15a4953c56fd031c79d91b07f1aa9b17eb0455f5c13d0eeabdd059350294d",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        },
+        {
+          "source": "s4",
+          "role": 1,
+          "kind": "offset",
+          "compatible": true,
+          "chi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "xi": 1.0,
+          "reward_sha256": "5e6760219df31507dc07463d939174c4aa3b4decbdb876da863e5db3e3a6b0f4",
+          "transition_sha256": "7f91ff9d29f21fbb6dcfb60bbb4712c27d5c75b11791de8f39dca75532369e9f"
+        }
+      ]
+    }
+  ]
+}

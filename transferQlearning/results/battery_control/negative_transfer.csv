@@ -1,0 +1,37 @@
+benchmark,target,pool,budget,method,negative_seeds,n_seeds,frequency,mean_downside,downside_seed_mcse,scenario_freq_low,scenario_freq_high,scenario_downside_low,scenario_downside_high
+city,12,mixed,84,Original Local Selection,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,12,mixed,84,Direct Pooling,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,12,mixed,84,All-Source Correction,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,12,mixed,168,Original Local Selection,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,12,mixed,168,Direct Pooling,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,12,mixed,168,All-Source Correction,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,12,similar,84,Original Local Selection,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,12,similar,84,Direct Pooling,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,12,similar,84,All-Source Correction,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,12,similar,168,Original Local Selection,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,12,similar,168,Direct Pooling,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,12,similar,168,All-Source Correction,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,2,mixed,84,Original Local Selection,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,2,mixed,84,Direct Pooling,1,3,0.3333333333333333,0.0027304344165874086,0.0027304344165874086,0.0,0.3333333333333333,0.0,0.007709337634954057
+city,2,mixed,84,All-Source Correction,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,2,mixed,168,Original Local Selection,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,2,mixed,168,Direct Pooling,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,2,mixed,168,All-Source Correction,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,2,similar,84,Original Local Selection,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,2,similar,84,Direct Pooling,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,2,similar,84,All-Source Correction,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,2,similar,168,Original Local Selection,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,2,similar,168,Direct Pooling,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,2,similar,168,All-Source Correction,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,6,mixed,84,Original Local Selection,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,6,mixed,84,Direct Pooling,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,6,mixed,84,All-Source Correction,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,6,mixed,168,Original Local Selection,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,6,mixed,168,Direct Pooling,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,6,mixed,168,All-Source Correction,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,6,similar,84,Original Local Selection,1,3,0.3333333333333333,0.0004630088994567573,0.0004630088994567573,0.0,0.3333333333333333,0.0,0.0018809521676685346
+city,6,similar,84,Direct Pooling,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,6,similar,84,All-Source Correction,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,6,similar,168,Original Local Selection,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,6,similar,168,Direct Pooling,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+city,6,similar,168,All-Source Correction,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
